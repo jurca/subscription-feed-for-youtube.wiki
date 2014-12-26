@@ -30,6 +30,6 @@ http://developers.google.com/apis-explorer/#p/youtube/v3/youtube.playlistItems.l
 
 Note: accessing the "watch history" playlist requires OAuth2 authorization
 
-## Getting video view count:
+## Getting video duration and view count
 
-http://developers.google.com/apis-explorer/#p/youtube/v3/youtube.videos.list?part=statistics&id=ZV1C0sLI3XI&fields=items%252Fstatistics%252FviewCount&_h=5&
+http://developers.google.com/apis-explorer/#p/youtube/v3/youtube.videos.list?part=contentDetails%252Cstatistics&id=ZV1C0sLI3XI&fields=items(contentDetails%252Fduration%252Cstatistics%252FviewCount)&_h=3&
