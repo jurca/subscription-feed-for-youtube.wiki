@@ -29,3 +29,7 @@ http://developers.google.com/apis-explorer/#p/youtube/v3/youtube.channels.list?p
 http://developers.google.com/apis-explorer/#p/youtube/v3/youtube.playlistItems.list?part=snippet%252CcontentDetails&maxResults=50&playlistId=playlist%20ID%20goes%20here&fields=pageInfo%252CnextPageToken%252Citems%252Fsnippet(publishedAt%252Ctitle%252Cdescription%252Cthumbnails%252CresourceId%252FvideoId)&_h=7&
 
 Note: accessing the "watch history" playlist requires OAuth2 authorization
+
+## Getting video view count:
+
+http://developers.google.com/apis-explorer/#p/youtube/v3/youtube.videos.list?part=statistics&id=ZV1C0sLI3XI&fields=items%252Fstatistics%252FviewCount&_h=5&
