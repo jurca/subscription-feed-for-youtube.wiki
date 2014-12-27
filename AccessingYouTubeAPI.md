@@ -6,6 +6,8 @@ Samples: https://developers.google.com/api-client-library/javascript/samples/sam
 
 OAuth2 tokens, refresh tokens and token expiration: https://developers.google.com/accounts/docs/OAuth2
 
+Getting and using a refresh token: https://developers.google.com/accounts/docs/OAuth2WebServer#offline
+
 General client API (OAuth2 token manipulation): https://developers.google.com/api-client-library/javascript/reference/referencedocs
 
 ##  Getting Account Info
