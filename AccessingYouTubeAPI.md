@@ -37,3 +37,7 @@ Note: accessing the "watch history" playlist requires OAuth2 authorization
 http://developers.google.com/apis-explorer/#p/youtube/v3/youtube.videos.list?part=contentDetails%252Cstatistics&id=ZV1C0sLI3XI&fields=items(contentDetails%252Fduration%252Cstatistics%252FviewCount)&_h=3&
 
 Duration of the longest known video: `"P1DT36M50S"`
+
+## Getting name and item count of a playlist
+
+http://developers.google.com/apis-explorer/#p/youtube/v3/youtube.playlists.list?part=snippet%252CcontentDetails&id=UUuNJh-8I-_4Z7thIXYRqn6g&_h=1&
