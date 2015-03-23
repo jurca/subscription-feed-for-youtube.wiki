@@ -10,6 +10,14 @@ Getting and using a refresh token: https://developers.google.com/accounts/docs/O
 
 General client API (OAuth2 token manipulation): https://developers.google.com/api-client-library/javascript/reference/referencedocs
 
+## Example video sources
+
+Playlist: https://www.youtube.com/playlist?list=LLD4qMoFPUEzSn4CurFLJkIQ
+
+User: https://www.youtube.com/user/stevelikes2curse
+
+Channel: https://www.youtube.com/channel/UCC552Sd-3nyi_tk2BudLUzA
+
 ##  Getting Account Info
 
 **Requires OAuth2 authorization:**
