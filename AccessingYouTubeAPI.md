@@ -10,6 +10,8 @@ Getting and using a refresh token: https://developers.google.com/accounts/docs/O
 
 General client API (OAuth2 token manipulation): https://developers.google.com/api-client-library/javascript/reference/referencedocs
 
+API quota info: https://console.developers.google.com/apis/api/youtube/quotas?project=arcane-transit-584
+
 ## Example video sources
 
 Playlist: https://www.youtube.com/playlist?list=LLD4qMoFPUEzSn4CurFLJkIQ
