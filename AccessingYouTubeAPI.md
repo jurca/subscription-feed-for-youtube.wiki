@@ -14,9 +14,9 @@ API quota info: https://console.developers.google.com/apis/api/youtube/quotas?pr
 
 ## Example video sources
 
-Playlist: https://www.youtube.com/playlist?list=LLD4qMoFPUEzSn4CurFLJkIQ
+Playlist: https://www.youtube.com/playlist?list=PLooJOgo-8bToEW-PRePfc0q2P8RqbTpev
 
-User: https://www.youtube.com/user/stevelikes2curse
+User: https://www.youtube.com/user/DarkMatter2525
 
 Channel: https://www.youtube.com/channel/UCC552Sd-3nyi_tk2BudLUzA
 
